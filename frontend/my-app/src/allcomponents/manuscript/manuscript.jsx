@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./manuscript.css";
 import Footer from "../footer/footer";
 
-const API_BASE = "http://localhost:5004/api/public";
+const API_BASE = "https://kova-publication.onrender.com/api/public";
 
 const SERVICE_OPTIONS = [
   "Article Publication",

@@ -3,7 +3,7 @@ import "./userdetails.css";
 
 
 
-const API_AUTH = "http://localhost:5004/api/auth";
+const API_AUTH = "https://kova-publication.onrender.com/api/auth";
 
 const UserDetails = () => {
   const [activeTab, setActiveTab] = useState("users");

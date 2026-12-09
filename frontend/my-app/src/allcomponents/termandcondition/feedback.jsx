@@ -17,7 +17,7 @@ const Feedback = () => {
 
     try {
       const fullMessage = `[FEEDBACK | ${rating} | Service: ${service}] ${message}`;
-      await axios.post("http://localhost:5004/api/public/contact", {
+      await axios.post("https://kova-publication.onrender.com/api/public/contact", {
         name,
         email,
         message: fullMessage,

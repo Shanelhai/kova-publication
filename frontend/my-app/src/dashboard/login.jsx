@@ -37,7 +37,7 @@ const Login = ({ formKey, onLogin }) => {
     e.preventDefault();
     setError("");
     try {
-      const res = await axios.post("http://localhost:5004/api/auth/login", formData);
+      const res = await axios.post("https://kova-publication.onrender.com/api/auth/login", formData);
       const { token, user } = res.data;
 
       if (token && user) {

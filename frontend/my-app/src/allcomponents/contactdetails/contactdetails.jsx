@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./contactdetails.css";
 
-const API_CONTACT = "http://localhost:5004/api/contact";
+const API_CONTACT = "https://kova-publication.onrender.com/api/contact";
 
 const getAuthToken = () => {
   return (

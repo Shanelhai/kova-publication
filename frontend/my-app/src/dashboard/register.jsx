@@ -41,7 +41,7 @@ const Register = ({ formKey, onRegister }) => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5004/api/auth/register",
+        "https://kova-publication.onrender.com/api/auth/register",
         formData
       );
 

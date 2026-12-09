@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./manuscriptdetails.css";
 
-const API_ADMIN = "http://localhost:5004/api/admin";
+const API_ADMIN = "https://kova-publication.onrender.com/api/admin";
 
 const getAuthToken = () => {
   return (

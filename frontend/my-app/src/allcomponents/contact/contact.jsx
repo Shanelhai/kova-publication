@@ -25,7 +25,7 @@ const Contact = () => {
     setErrorMsg("");
 
     try {
-      const res = await fetch("http://localhost:5004/api/contact", {
+      const res = await fetch("https://kova-publication.onrender.com/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
