@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://kovapublication.com</loc>
+    <loc>https://www.kovapublication.com/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kovapublication.com</loc>
+    <loc>https://www.kovapublication.com/about</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kovapublication.com</loc>
+    <loc>https://www.kovapublication.com/services</loc>
     <priority>0.9</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kovapublication.com</loc>
+    <loc>https://www.kovapublication.com/contact</loc>
     <priority>0.8</priority>
   </url>
 </urlset>
