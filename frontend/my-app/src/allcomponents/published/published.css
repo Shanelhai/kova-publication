@@ -1,0 +1,349 @@
+/* =========================================
+   Kova Publication — Published Archive CSS
+   Responsive Across All Devices + Times New Roman
+   ========================================= */
+:root {
+  --pub-bg: #e4d8cf;
+  --pub-surface: #ece2da;
+  --pub-input: #e5d9d0;
+  --pub-hover: #dcd0c6;
+  --pub-ink: #242321;
+  --pub-muted: #5c5752;
+  --pub-btn: #1e1d1b;
+  --pub-btn-hover: #0e0d0c;
+  --pub-btn-text: #f5efe9;
+  --pub-line-soft: rgba(36, 35, 33, 0.14);
+  --pub-line-dashed: rgba(36, 35, 33, 0.24);
+  --pub-line-strong: rgba(36, 35, 33, 0.3);
+  --pub-danger-bg: #f3e1dc;
+  --pub-danger-text: #8a2c20;
+  --pub-success-bg: #dfece3;
+  --pub-success-text: #26593a;
+  --pub-nav-offset: 72px;
+}
+
+.adm-page {
+  width: 100%;
+  max-width: 100vw;
+  min-height: auto;
+  overflow-x: clip;
+  background-color: var(--pub-bg);
+  color: var(--pub-ink);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  padding: calc(var(--pub-nav-offset) + 1.75rem) 1.5rem 4rem;
+  text-align: left;
+}
+
+.adm-page,
+.adm-page * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.adm-container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+.adm-header {
+  background-color: var(--pub-surface);
+  border: 1px solid var(--pub-line-soft);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.adm-header > div {
+  min-width: 0;
+  flex: 1 1 300px;
+}
+
+.adm-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background-color: var(--pub-bg);
+  border: 1px solid var(--pub-line-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.adm-header h1 {
+  margin: 0 0 4px;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--pub-ink);
+}
+
+.adm-header p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--pub-muted);
+}
+
+.adm-stat-card {
+  background-color: var(--pub-surface);
+  border: 1px solid var(--pub-line-soft);
+  border-left: 3px solid var(--pub-ink);
+  border-radius: 0 12px 12px 0;
+  padding: 16px 20px;
+  min-width: 140px;
+}
+
+.adm-stat-card span {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pub-muted);
+  margin-bottom: 4px;
+}
+
+.adm-stat-card strong {
+  font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+  color: var(--pub-ink);
+}
+
+.adm-toolbar {
+  background-color: var(--pub-surface);
+  border: 1px solid var(--pub-line-soft);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.adm-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+
+.adm-pill {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--pub-line-soft);
+  background-color: var(--pub-bg);
+  color: var(--pub-ink);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.adm-pill:hover {
+  background-color: var(--pub-hover);
+}
+
+.adm-pill.active {
+  background-color: var(--pub-btn);
+  color: var(--pub-btn-text);
+  border-color: var(--pub-btn);
+}
+
+.adm-search-box {
+  display: flex;
+  gap: 8px;
+  flex: 1 1 280px;
+  max-width: 440px;
+  min-width: 0;
+}
+
+.adm-input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--pub-line-strong);
+  background-color: var(--pub-input);
+  color: var(--pub-ink);
+  font-size: 0.95rem;
+  text-align: left;
+  outline: none;
+}
+
+.adm-input:focus {
+  border-color: var(--pub-btn);
+  background-color: #f4ece5;
+}
+
+.adm-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.adm-btn-primary {
+  background-color: var(--pub-btn);
+  color: var(--pub-btn-text);
+  border-color: var(--pub-btn);
+}
+
+.adm-btn-primary:hover {
+  background-color: var(--pub-btn-hover);
+}
+
+.adm-btn-outline {
+  background-color: transparent;
+  color: var(--pub-ink);
+  border-color: var(--pub-line-strong);
+}
+
+.adm-btn-outline:hover {
+  background-color: var(--pub-hover);
+}
+
+.adm-btn-sm {
+  padding: 7px 14px;
+  font-size: 0.76rem;
+}
+
+.adm-panel {
+  background-color: var(--pub-surface);
+  border: 1px solid var(--pub-line-soft);
+  border-radius: 16px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.adm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.adm-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.adm-table th {
+  padding: 12px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pub-muted);
+  border-bottom: 1px solid var(--pub-line-strong);
+  white-space: nowrap;
+}
+
+.adm-table td {
+  padding: 14px;
+  font-size: 0.96rem;
+  border-bottom: 1px dashed var(--pub-line-dashed);
+  vertical-align: top;
+}
+
+.adm-table tr:last-child td {
+  border-bottom: none;
+}
+
+.adm-table tr:hover td {
+  background-color: rgba(220, 208, 198, 0.35);
+}
+
+.adm-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background-color: var(--pub-bg);
+  border: 1px solid var(--pub-line-strong);
+}
+
+.adm-status.published,
+.adm-status.accepted {
+  background-color: var(--pub-success-bg);
+  color: var(--pub-success-text);
+  border-color: rgba(38, 89, 58, 0.3);
+}
+
+.adm-state-box {
+  text-align: center;
+  padding: 36px 18px;
+  color: var(--pub-muted);
+  font-size: 1rem;
+}
+
+.adm-alert {
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.adm-alert.error {
+  background-color: var(--pub-danger-bg);
+  color: var(--pub-danger-text);
+}
+
+@media (max-width: 680px) {
+  :root {
+    --pub-nav-offset: 66px;
+  }
+
+  .adm-page {
+    padding: calc(var(--pub-nav-offset) + 1.15rem) 0.9rem 3rem;
+  }
+
+  .adm-header,
+  .adm-toolbar,
+  .adm-panel {
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+
+  .adm-stat-card {
+    width: 100%;
+  }
+
+  .adm-search-box {
+    flex-direction: column;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .adm-search-box .adm-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,770 @@
+/* =========================================
+   Kova Publication — Manuscript Submission & Tracking
+   Responsive Across All Devices + Times New Roman
+   ========================================= */
+:root {
+  --ms-bg: #e4d8cf;
+  --ms-surface: #ece2da;
+  --ms-input-bg: #e5d9d0;
+  --ms-hover: #dcd0c6;
+  --ms-ink: #242321;
+  --ms-muted: #5c5752;
+  --ms-placeholder: #8d867f;
+  --ms-btn: #1e1d1b;
+  --ms-btn-hover: #0e0d0c;
+  --ms-btn-text: #f5efe9;
+  --ms-line-soft: rgba(36, 35, 33, 0.14);
+  --ms-line-dashed: rgba(36, 35, 33, 0.24);
+  --ms-line-strong: rgba(36, 35, 33, 0.3);
+  --ms-error: #8a2c20;
+  --ms-success: #26593a;
+  --ms-nav-offset: 72px;
+}
+
+.kova-ms-page {
+  width: 100%;
+  max-width: 100vw;
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: var(--ms-bg);
+  color: var(--ms-ink);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  line-height: 1.65;
+  text-align: left;
+  padding-top: var(--ms-nav-offset);
+}
+
+.kova-ms-page,
+.kova-ms-page * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.ms-container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================
+   Hero & Tab Switcher
+   ========================================= */
+.ms-hero {
+  padding: 64px 0 48px;
+  background-color: var(--ms-bg);
+  border-bottom: 1px solid var(--ms-line-soft);
+}
+
+.ms-hero-content {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ms-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  background-color: var(--ms-surface);
+  color: var(--ms-ink);
+  border: 1px solid var(--ms-line-soft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.ms-hero-content h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.2;
+  margin: 0 0 14px;
+  font-weight: 700;
+  color: var(--ms-ink);
+}
+
+.ms-hero-content p {
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+  color: var(--ms-muted);
+  margin: 0 auto 26px;
+  max-width: 650px;
+}
+
+.ms-tabs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 16px;
+  padding: 6px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.ms-tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: transparent;
+  color: var(--ms-muted);
+  font-size: clamp(0.78rem, 1.25vw, 0.9rem);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  white-space: normal;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ms-tab-btn:hover {
+  color: var(--ms-ink);
+}
+
+.ms-tab-btn.active {
+  background-color: var(--ms-btn);
+  color: var(--ms-btn-text);
+}
+
+/* =========================================
+   Main Two-Column Layout
+   ========================================= */
+.ms-main {
+  padding: 56px 0 76px;
+  background-color: var(--ms-surface);
+}
+
+.ms-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.22fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* Left Sidebar */
+.ms-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.ms-side-card {
+  background-color: var(--ms-bg);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+  min-width: 0;
+}
+
+.ms-subtag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ms-muted);
+  margin-bottom: 6px;
+}
+
+.ms-side-card h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.55rem);
+  margin: 0 0 16px;
+  color: var(--ms-ink);
+}
+
+.ms-guide-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ms-guide-list li {
+  background-color: var(--ms-surface);
+  border-left: 3px solid var(--ms-ink);
+  padding: 12px 14px;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.96rem;
+  color: var(--ms-muted);
+}
+
+.ms-guide-list li strong {
+  color: var(--ms-ink);
+}
+
+.ms-guide-list code {
+  background-color: var(--ms-input-bg);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  color: var(--ms-ink);
+}
+
+.ms-quick-track-card h3 {
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: var(--ms-ink);
+}
+
+.ms-quick-track-card p {
+  font-size: 0.96rem;
+  color: var(--ms-muted);
+  margin: 0 0 16px;
+}
+
+/* =========================================
+   Right Tactile Form / Tracker Card
+   ========================================= */
+.ms-card-outer {
+  background-color: var(--ms-bg);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 22px;
+  padding: 8px;
+  min-width: 0;
+  width: 100%;
+}
+
+.ms-card-inner {
+  background-color: var(--ms-bg);
+  border: 1px dashed var(--ms-line-dashed);
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: left;
+  min-width: 0;
+}
+
+.ms-form-header {
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.ms-form-header h2 {
+  font-size: clamp(1.45rem, 2.5vw, 1.75rem);
+  margin: 0 0 6px;
+  color: var(--ms-ink);
+}
+
+.ms-form-header p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ms-muted);
+}
+
+.ms-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.ms-row-two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.ms-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+}
+
+.ms-field label {
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ms-muted);
+}
+
+.ms-field input,
+.ms-field select,
+.ms-track-input-row input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--ms-line-strong);
+  background-color: var(--ms-input-bg);
+  color: var(--ms-ink);
+  font-size: 0.98rem;
+  text-align: left;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.ms-field input::placeholder,
+.ms-track-input-row input::placeholder {
+  color: var(--ms-placeholder);
+}
+
+.ms-field input:focus,
+.ms-field select:focus,
+.ms-track-input-row input:focus {
+  border-color: var(--ms-btn);
+  background-color: #f4ece5;
+}
+
+/* File Upload Dropzone */
+.ms-file-hidden {
+  display: none;
+}
+
+.ms-file-dropzone {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 22px 16px;
+  border-radius: 12px;
+  border: 1.5px dashed var(--ms-line-strong);
+  background-color: var(--ms-surface);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.ms-file-dropzone:hover {
+  background-color: var(--ms-hover);
+  border-color: var(--ms-ink);
+}
+
+.ms-file-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ms-ink);
+  margin-bottom: 4px;
+}
+
+.ms-file-hint {
+  font-size: 0.88rem;
+  color: var(--ms-muted);
+}
+
+/* Buttons */
+.ms-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+  max-width: 100%;
+  padding: 13px 22px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 1.3;
+  white-space: normal;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.ms-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ms-btn-primary {
+  background-color: var(--ms-btn);
+  color: var(--ms-btn-text);
+  border-color: var(--ms-btn);
+}
+
+.ms-btn-primary:hover:not(:disabled) {
+  background-color: var(--ms-btn-hover);
+}
+
+.ms-btn-outline {
+  background-color: transparent;
+  color: var(--ms-ink);
+  border-color: var(--ms-line-strong);
+}
+
+.ms-btn-outline:hover:not(:disabled) {
+  background-color: var(--ms-hover);
+  border-color: var(--ms-ink);
+}
+
+.ms-btn-sm {
+  padding: 9px 16px;
+  font-size: 0.78rem;
+}
+
+.ms-btn-full {
+  width: 100%;
+  margin-top: 4px;
+}
+
+/* Feedback */
+.ms-feedback {
+  margin: 0;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.ms-feedback.error {
+  color: var(--ms-error);
+}
+
+/* =========================================
+   Success State After Submission
+   ========================================= */
+.ms-success-panel h2 {
+  font-size: clamp(1.45rem, 2.5vw, 1.7rem);
+  margin: 10px 0 8px;
+}
+
+.ms-success-panel > p {
+  font-size: 0.98rem;
+  color: var(--ms-muted);
+  margin: 0 0 20px;
+}
+
+.ms-status-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ms-status-pill.success {
+  background-color: #dfece3;
+  color: var(--ms-success);
+  border: 1px solid rgba(38, 89, 58, 0.3);
+}
+
+.ms-status-pill.active {
+  background-color: var(--ms-btn);
+  color: var(--ms-btn-text);
+}
+
+.ms-tracking-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-strong);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+}
+
+.ms-tracking-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ms-muted);
+}
+
+.ms-tracking-code {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  letter-spacing: 0.06em;
+  color: var(--ms-ink);
+}
+
+.ms-summary-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.ms-summary-grid div {
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 10px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.ms-summary-grid span {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ms-muted);
+  margin-bottom: 4px;
+}
+
+.ms-summary-grid p {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ms-ink);
+}
+
+.ms-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* =========================================
+   Live Tracking View
+   ========================================= */
+.ms-track-form {
+  margin-bottom: 18px;
+}
+
+.ms-track-input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.ms-track-result {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--ms-line-dashed);
+}
+
+.ms-track-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  margin-bottom: 22px;
+}
+
+.ms-track-id-title {
+  margin: 2px 0 0;
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  letter-spacing: 0.05em;
+  color: var(--ms-ink);
+}
+
+/* Status Stepper */
+.ms-stepper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.ms-step {
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 10px;
+  padding: 10px 8px;
+  text-align: center;
+  opacity: 0.55;
+  min-width: 0;
+}
+
+.ms-step.done {
+  opacity: 1;
+  border-color: var(--ms-ink);
+  background-color: var(--ms-input-bg);
+}
+
+.ms-step-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--ms-hover);
+  color: var(--ms-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ms-step.done .ms-step-dot {
+  background-color: var(--ms-btn);
+  color: var(--ms-btn-text);
+}
+
+.ms-step-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ms-ink);
+}
+
+/* Tracked Metadata Grid */
+.ms-details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.ms-detail-box {
+  background-color: var(--ms-surface);
+  border: 1px solid var(--ms-line-soft);
+  border-radius: 10px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.ms-detail-box.ms-full-span {
+  grid-column: 1 / -1;
+}
+
+.ms-detail-box span {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ms-muted);
+  margin-bottom: 3px;
+}
+
+.ms-detail-box p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ms-ink);
+}
+
+.ms-remarks-box {
+  margin-top: 14px;
+  background-color: var(--ms-surface);
+  border-left: 3px solid var(--ms-ink);
+  border-radius: 0 10px 10px 0;
+  padding: 14px 16px;
+  min-width: 0;
+}
+
+.ms-remarks-box span {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ms-muted);
+  margin-bottom: 4px;
+}
+
+.ms-remarks-box p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ms-ink);
+}
+
+/* =========================================
+   Responsive Breakpoints (All Screens)
+   ========================================= */
+
+/* Tablets & Small Laptops (<= 960px) */
+@media (max-width: 960px) {
+  .ms-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .ms-stepper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Mobile Screens (<= 680px) */
+@media (max-width: 680px) {
+  :root {
+    --ms-nav-offset: 66px;
+  }
+
+  .ms-container {
+    padding: 0 16px;
+  }
+
+  .ms-hero {
+    padding: 44px 0 36px;
+  }
+
+  .ms-main {
+    padding: 36px 0 56px;
+  }
+
+  .ms-tabs {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 100%;
+    border-radius: 14px;
+    padding: 6px;
+    gap: 6px;
+  }
+
+  .ms-tab-btn {
+    border-radius: 10px;
+    min-height: 42px;
+    padding: 9px 12px;
+    font-size: 0.8rem;
+  }
+
+  .ms-side-card {
+    padding: 20px 16px;
+  }
+
+  .ms-row-two,
+  .ms-summary-grid,
+  .ms-details-grid,
+  .ms-track-input-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .ms-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ms-card-outer {
+    border-radius: 18px;
+    padding: 6px;
+  }
+
+  .ms-card-inner {
+    border-radius: 14px;
+    padding: 18px 14px;
+  }
+
+  .ms-success-actions .ms-btn,
+  .ms-track-input-row .ms-btn {
+    width: 100%;
+  }
+}
+
+/* Extra Small Mobile Screens (<= 400px) */
+@media (max-width: 400px) {
+  .ms-stepper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

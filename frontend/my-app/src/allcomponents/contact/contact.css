@@ -1,0 +1,341 @@
+/* =========================================
+   Kova Publication — Responsive Contact CSS
+   Left-Aligned Labels + Warm Sand Palette
+   ========================================= */
+:root {
+  --contact-bg: #e4d8cf;
+  --contact-card: #ece2da;
+  --contact-input-bg: #e5d9d0;
+  --contact-ink: #242321;
+  --contact-muted: #5c5752;
+  --contact-placeholder: #8d867f;
+  --contact-btn: #1e1d1b;
+  --contact-btn-hover: #0e0d0c;
+  --contact-btn-text: #f5efe9;
+  --contact-line-soft: rgba(36, 35, 33, 0.14);
+  --contact-line-dashed: rgba(36, 35, 33, 0.22);
+  --contact-line-input: rgba(36, 35, 33, 0.24);
+  --contact-error: #8a2c20;
+  --contact-success: #26593a;
+}
+
+.contact-page {
+  width: 100%;
+  max-width: 100vw;
+  min-height: auto;
+  overflow-x: clip;
+  background-color: var(--contact-bg);
+  color: var(--contact-ink);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  padding: 3.5rem 2rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.contact-page,
+.contact-page * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.contact-container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+/* =========================================
+   Left Column: Editorial Heading & Info
+   ========================================= */
+.contact-info-col {
+  min-width: 0;
+  text-align: left;
+}
+
+.contact-heading {
+  margin: 0 0 1.15rem;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  color: var(--contact-ink);
+  text-align: left;
+}
+
+.contact-subtext {
+  margin: 0 0 2.25rem;
+  font-size: clamp(0.98rem, 1.25vw, 1.05rem);
+  line-height: 1.6;
+  color: var(--contact-muted);
+  max-width: 44ch;
+  text-align: left;
+}
+
+.contact-subtext strong {
+  color: var(--contact-ink);
+  font-weight: 600;
+}
+
+.contact-details-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.contact-icon-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background-color: var(--contact-card);
+  border: 1px solid var(--contact-line-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--contact-muted);
+}
+
+.contact-svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contact-detail-text {
+  color: var(--contact-ink);
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1.4;
+  min-width: 0;
+  transition: opacity 0.2s ease;
+}
+
+a.contact-detail-text:hover {
+  opacity: 0.7;
+}
+
+/* =========================================
+   Right Column: Tactile Form Card
+   ========================================= */
+.contact-form-col {
+  min-width: 0;
+  width: 100%;
+}
+
+.contact-card-outer {
+  background-color: var(--contact-card);
+  border: 1px solid var(--contact-line-soft);
+  border-radius: 24px;
+  padding: 0.55rem;
+  width: 100%;
+}
+
+.contact-card-inner {
+  background-color: var(--contact-card);
+  border: 1px dashed var(--contact-line-dashed);
+  border-radius: 19px;
+  padding: 2.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  width: 100%;
+}
+
+.contact-card-inner > .form-field:first-child {
+  width: 100%;
+  padding-bottom: 0.25rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.5rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.form-field label {
+  text-align: left;
+  padding-left: 0.15rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--contact-muted);
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1.05rem;
+  border-radius: 12px;
+  border: 1px solid var(--contact-line-input);
+  background-color: var(--contact-input-bg);
+  color: var(--contact-ink);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 0.96rem;
+  text-align: left;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: var(--contact-placeholder);
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color: var(--contact-btn);
+  background-color: #f4ece5;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 115px;
+}
+
+/* Two-Column Row */
+.form-row-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem;
+  width: 100%;
+}
+
+/* Feedback Messages */
+.contact-feedback {
+  margin: 0;
+  text-align: left;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.contact-feedback.error {
+  color: var(--contact-error);
+}
+
+.contact-feedback.success {
+  color: var(--contact-success);
+}
+
+/* Submit Pill Button */
+.contact-submit-btn {
+  margin-top: 0.35rem;
+  width: 100%;
+  padding: 0.92rem 1.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--contact-btn);
+  background-color: var(--contact-btn);
+  color: var(--contact-btn-text);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.contact-submit-btn:hover:not(:disabled) {
+  background-color: var(--contact-btn-hover);
+}
+
+.contact-submit-btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.contact-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   Responsive Breakpoints (All Screens)
+   ========================================= */
+
+/* Tablets & Small Laptops (<= 960px) */
+@media (max-width: 960px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+    align-items: start;
+  }
+
+  .contact-page {
+    justify-content: flex-start;
+    padding: 2.25rem 1.25rem 3.5rem;
+  }
+
+  .contact-subtext {
+    margin-bottom: 1.5rem;
+    max-width: 100%;
+  }
+}
+
+/* Mobile Screens (<= 640px) */
+@media (max-width: 640px) {
+  .contact-page {
+    padding: 1.75rem 1rem 3rem;
+  }
+
+  .form-row-two {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .contact-card-outer {
+    border-radius: 18px;
+    padding: 0.4rem;
+  }
+
+  .contact-card-inner {
+    border-radius: 14px;
+    padding: 1.35rem 1.1rem;
+    gap: 1.1rem;
+  }
+
+  .contact-detail-item {
+    gap: 0.75rem;
+  }
+
+  .contact-icon-badge {
+    width: 36px;
+    height: 36px;
+  }
+
+  .contact-submit-btn {
+    letter-spacing: 0.12em;
+    padding: 0.88rem 1.25rem;
+  }
+}

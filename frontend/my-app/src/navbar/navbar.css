@@ -1,0 +1,381 @@
+/* =========================================
+   Kova Publication — Fixed Responsive Navbar
+   Warm Sand Palette + Times New Roman
+   ========================================= */
+:root {
+  --bg-sand: #e6dad2;
+  --bg-sand-elevated: #efe6df;
+  --bg-pill-hover: #dcd0c6;
+  --ink-primary: #262523;
+  --ink-button: #33322f;
+  --ink-button-hover: #1c1b19;
+  --ink-text-light: #f6f1ec;
+  --ink-muted: #69645f;
+  --border-subtle: rgba(38, 37, 35, 0.14);
+  --border-strong: rgba(38, 37, 35, 0.32);
+  --nav-height: 70px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: var(--nav-height);
+  background-color: var(--bg-sand);
+  color: var(--ink-primary);
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.navbar-wrapper,
+.navbar-wrapper * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   Fixed Top Navbar
+   ========================================= */
+.navbar-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  min-height: var(--nav-height);
+  z-index: 1000;
+  background-color: rgba(230, 218, 210, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.navbar {
+  max-width: 1320px;
+  width: 100%;
+  min-height: var(--nav-height);
+  margin: 0 auto;
+  padding: 0.75rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+}
+
+.nav-logo {
+  text-decoration: none;
+  color: var(--ink-primary);
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* =========================================
+   Nav Pill Links (.nav-pill-link)
+   ========================================= */
+.nav-pill-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--ink-primary);
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.48rem 0.85rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-pill-link:hover {
+  background-color: var(--bg-pill-hover);
+  border-color: var(--border-subtle);
+}
+
+.nav-pill-link.active {
+  background-color: var(--ink-button);
+  color: var(--ink-text-light);
+  border-color: var(--ink-button);
+}
+
+.pill-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pill-icon {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.pill-text {
+  line-height: 1.1;
+}
+
+/* =========================================
+   Profile Avatar Link
+   ========================================= */
+.profile-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1.5px solid var(--border-strong);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.profile-link:hover,
+.profile-link.active {
+  border-color: var(--ink-button);
+  transform: scale(1.03);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================
+   Reusable Buttons
+   ========================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.68rem 1.5rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-primary {
+  background-color: var(--ink-button);
+  color: var(--ink-text-light);
+  border-color: var(--ink-button);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--ink-button-hover);
+  border-color: var(--ink-button-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--bg-pill-hover);
+  border-color: var(--ink-button);
+}
+
+.btn-soft {
+  background-color: var(--bg-sand-elevated);
+  color: var(--ink-primary);
+  border-color: var(--border-subtle);
+}
+
+.btn-soft:hover:not(:disabled) {
+  background-color: var(--bg-pill-hover);
+}
+
+.btn-sm {
+  padding: 0.46rem 1.05rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.btn-lg {
+  padding: 0.88rem 2rem;
+  font-size: 0.88rem;
+}
+
+/* =========================================
+   Hamburger Button & Responsive Drawer
+   ========================================= */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background-color: var(--bg-sand-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.hamburger span {
+  display: block;
+  width: 18px;
+  height: 1.8px;
+  background-color: var(--ink-primary);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: translateY(6.8px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-6.8px) rotate(-45deg);
+}
+
+/* Medium Laptops (1081px - 1240px): Compact links so nothing wraps */
+@media (max-width: 1240px) {
+  .navbar {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .nav-pill-link {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.86rem;
+  }
+}
+
+/* Tablets & Small Laptops (<= 1080px): Switch to clean dropdown drawer */
+@media (max-width: 1080px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100vh - var(--nav-height));
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem 1.5rem;
+    background-color: var(--bg-sand-elevated);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: 0 12px 24px rgba(38, 37, 35, 0.12);
+    z-index: 999;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-pill-link {
+    width: 100%;
+    padding: 0.72rem 1rem;
+    font-size: 0.96rem;
+    border-radius: 10px;
+    background-color: rgba(230, 218, 210, 0.55);
+  }
+
+  .nav-links .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+  }
+}
+
+/* Small Mobile Phones (<= 480px) */
+@media (max-width: 480px) {
+  :root {
+    --nav-height: 64px;
+  }
+
+  .navbar {
+    padding: 0.65rem 1rem;
+    gap: 0.5rem;
+  }
+
+  .nav-logo {
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+  }
+
+  .nav-right {
+    gap: 0.45rem;
+  }
+
+  .profile-link {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hamburger {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-links {
+    padding: 0.85rem 1rem 1.25rem;
+  }
+}

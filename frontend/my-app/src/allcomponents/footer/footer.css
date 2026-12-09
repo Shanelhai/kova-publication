@@ -1,0 +1,268 @@
+/* =========================================
+   Kova Publication Footer
+   Editorial Warm Sand + Times New Roman
+   Responsive for Small to Large Screens
+   ========================================= */
+.kova-footer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: linear-gradient(180deg, #ece2da 0%, #e4d8cf 100%);
+  color: #242321;
+  border-top: 1px solid rgba(36, 35, 33, 0.18);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  padding: 3.75rem 2rem 1.75rem;
+}
+
+.kova-footer,
+.kova-footer * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+}
+
+.kova-footer-inner {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* 5-Column Balanced Grid for Large Screens */
+.kova-footer-top {
+  display: grid;
+  grid-template-columns: 1.45fr 0.8fr 1.1fr 1.05fr 1.2fr;
+  gap: 2rem;
+  align-items: start;
+  padding-bottom: 2.75rem;
+  border-bottom: 1px dashed rgba(36, 35, 33, 0.24);
+}
+
+.kova-footer-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
+}
+
+/* Brand Column */
+.kova-footer-logo {
+  display: inline-block;
+  text-decoration: none;
+  color: #242321;
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 2px solid #242321;
+}
+
+.kova-footer-about {
+  margin: 0 0 1.35rem;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: #5c5752;
+  max-width: 34ch;
+}
+
+/* Social Icon Buttons */
+.kova-social-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.kova-icon-link {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ece2da;
+  color: #242321;
+  border: 1px solid rgba(36, 35, 33, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.kova-icon-link:hover {
+  background-color: #1e1d1b;
+  color: #f5efe9;
+  border-color: #1e1d1b;
+  transform: translateY(-2px);
+}
+
+.kova-svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Column Headings */
+.kova-footer-heading {
+  position: relative;
+  margin: 0 0 1.1rem;
+  padding-bottom: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  color: #242321;
+}
+
+.kova-footer-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 24px;
+  height: 1.5px;
+  background-color: rgba(36, 35, 33, 0.45);
+}
+
+/* Links & Contact Lists */
+.kova-footer-list,
+.kova-footer-contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.kova-footer-list li,
+.kova-footer-contact-list li {
+  line-height: 1.45;
+  text-align: left;
+}
+
+.kova-footer-list a {
+  display: inline-block;
+  text-decoration: none;
+  color: #5c5752;
+  font-size: 0.96rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.kova-footer-list a:hover {
+  color: #242321;
+  transform: translateX(3px);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kova-contact-link,
+.kova-hours-row {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: #5c5752;
+  font-size: 0.95rem;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.kova-contact-link:hover {
+  color: #242321;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kova-contact-svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* Bottom Copyright Bar */
+.kova-footer-bottom {
+  padding-top: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+  flex-wrap: wrap;
+}
+
+.kova-footer-bottom p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #5c5752;
+}
+
+/* =========================================
+   Responsive Breakpoints (All Screens)
+   ========================================= */
+
+/* Medium Desktops & Laptops (<= 1160px) */
+@media (max-width: 1160px) {
+  .kova-footer-top {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem 1.5rem;
+  }
+
+  .kova-brand-col {
+    grid-column: 1 / -1;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px dashed rgba(36, 35, 33, 0.18);
+  }
+
+  .kova-footer-about {
+    max-width: 58ch;
+  }
+}
+
+/* Tablets (<= 780px) */
+@media (max-width: 780px) {
+  .kova-footer {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  .kova-footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.85rem 1.5rem;
+  }
+}
+
+/* Small Mobile Phones (<= 480px) */
+@media (max-width: 480px) {
+  .kova-footer {
+    padding: 2.5rem 1.15rem 1.4rem;
+  }
+
+  .kova-footer-top {
+    grid-template-columns: 1fr;
+    gap: 1.65rem;
+    padding-bottom: 2rem;
+  }
+
+  .kova-footer-logo {
+    font-size: 1.25rem;
+  }
+
+  .kova-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+}

@@ -1,0 +1,310 @@
+/* =========================================
+   Kova Publication — Legal, Policy & Feedback CSS
+   Responsive Across All Devices + Times New Roman
+   ========================================= */
+:root {
+  --leg-bg: #e4d8cf;
+  --leg-card: #ece2da;
+  --leg-input: #e5d9d0;
+  --leg-hover: #dcd0c6;
+  --leg-ink: #242321;
+  --leg-muted: #5c5752;
+  --leg-placeholder: #8d867f;
+  --leg-btn: #1e1d1b;
+  --leg-btn-hover: #0e0d0c;
+  --leg-btn-text: #f5efe9;
+  --leg-line-soft: rgba(36, 35, 33, 0.14);
+  --leg-line-dashed: rgba(36, 35, 33, 0.24);
+  --leg-line-strong: rgba(36, 35, 33, 0.28);
+  --leg-error-bg: #f3e1dc;
+  --leg-error-text: #8a2c20;
+  --leg-success-bg: #dfece3;
+  --leg-success-text: #26593a;
+  --leg-nav-offset: 72px;
+}
+
+.legal-page {
+  width: 100%;
+  max-width: 100vw;
+  min-height: auto;
+  overflow-x: clip;
+  background-color: var(--leg-bg);
+  color: var(--leg-ink);
+  font-family: "Times New Roman", Times, Georgia, serif;
+  padding: calc(var(--leg-nav-offset) + 2.25rem) 1.5rem 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.legal-page,
+.legal-page * {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.legal-box {
+  width: 100%;
+  max-width: 860px;
+  min-width: 0;
+  background-color: var(--leg-card);
+  border: 1px solid var(--leg-line-soft);
+  border-radius: 18px;
+  padding: 2.25rem 2rem;
+  text-align: left;
+}
+
+.legal-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background-color: var(--leg-bg);
+  border: 1px solid var(--leg-line-soft);
+  color: var(--leg-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: left;
+  margin-bottom: 0.85rem;
+}
+
+.legal-heading {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.65rem, 3.4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--leg-ink);
+  text-align: left;
+}
+
+.legal-sub {
+  margin: 0 0 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px dashed var(--leg-line-dashed);
+  font-size: clamp(0.92rem, 1.4vw, 0.98rem);
+  color: var(--leg-muted);
+  text-align: left;
+}
+
+/* Policy Sections */
+.legal-block {
+  background-color: var(--leg-bg);
+  border: 1px solid var(--leg-line-soft);
+  border-left: 3px solid var(--leg-ink);
+  border-radius: 0 12px 12px 0;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1.15rem;
+  text-align: left;
+  min-width: 0;
+}
+
+.legal-block:last-child {
+  margin-bottom: 0;
+}
+
+.legal-block h3 {
+  margin: 0 0 0.45rem;
+  font-size: clamp(1.05rem, 1.8vw, 1.18rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--leg-ink);
+  text-align: left;
+}
+
+.legal-block p {
+  margin: 0;
+  font-size: clamp(0.95rem, 1.4vw, 1rem);
+  line-height: 1.65;
+  color: var(--leg-muted);
+  text-align: left;
+}
+
+/* =========================================
+   Feedback Form Styles (Left-Aligned)
+   ========================================= */
+.fb-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  width: 100%;
+  text-align: left;
+}
+
+.fb-row-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.15rem;
+  width: 100%;
+}
+
+.fb-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.45rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.fb-field label {
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--leg-muted);
+}
+
+.fb-field input,
+.fb-field select,
+.fb-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 0.82rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--leg-line-strong);
+  background-color: var(--leg-input);
+  color: var(--leg-ink);
+  font-size: 0.98rem;
+  text-align: left;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.fb-field input::placeholder,
+.fb-field textarea::placeholder {
+  color: var(--leg-placeholder);
+}
+
+.fb-field input:focus,
+.fb-field select:focus,
+.fb-field textarea:focus {
+  border-color: var(--leg-btn);
+  background-color: #f4ece5;
+}
+
+.fb-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.fb-btn {
+  margin-top: 0.35rem;
+  width: 100%;
+  min-height: 46px;
+  padding: 0.9rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--leg-btn);
+  background-color: var(--leg-btn);
+  color: var(--leg-btn-text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  white-space: normal;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.fb-btn:hover:not(:disabled) {
+  background-color: var(--leg-btn-hover);
+}
+
+.fb-btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.fb-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Status Messages */
+.msg-ok,
+.msg-err {
+  padding: 0.85rem 1.1rem;
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+  font-size: 0.96rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.msg-ok {
+  background-color: var(--leg-success-bg);
+  color: var(--leg-success-text);
+  border: 1px solid rgba(38, 89, 58, 0.28);
+}
+
+.msg-err {
+  background-color: var(--leg-error-bg);
+  color: var(--leg-error-text);
+  border: 1px solid rgba(138, 44, 32, 0.28);
+}
+
+/* =========================================
+   Responsive Breakpoints (All Screens)
+   ========================================= */
+
+/* Tablets (<= 780px) */
+@media (max-width: 780px) {
+  .legal-page {
+    padding: calc(var(--leg-nav-offset) + 1.5rem) 1.15rem 3.5rem;
+  }
+
+  .legal-box {
+    padding: 1.85rem 1.5rem;
+    border-radius: 16px;
+  }
+}
+
+/* Mobile Screens (<= 640px) */
+@media (max-width: 640px) {
+  :root {
+    --leg-nav-offset: 66px;
+  }
+
+  .legal-page {
+    padding: calc(var(--leg-nav-offset) + 1.15rem) 0.9rem 3rem;
+  }
+
+  .legal-box {
+    padding: 1.45rem 1.1rem;
+    border-radius: 14px;
+  }
+
+  .legal-sub {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+  }
+
+  .legal-block {
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.95rem;
+    border-radius: 0 10px 10px 0;
+  }
+
+  .fb-row-2 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .fb-field input,
+  .fb-field select,
+  .fb-field textarea {
+    padding: 0.76rem 0.9rem;
+    font-size: 0.95rem;
+  }
+
+  .fb-btn {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    padding: 0.85rem 1.1rem;
+  }
+}
