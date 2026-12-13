@@ -63,7 +63,7 @@ const Footer = () => {
             <ul className="kova-footer-contact-list">
               <li>
                 <a
-                  href="mailto:kovapublication@gmail.com"
+                  href="mailto:submit@kovapublication.com"
                   className="kova-contact-link"
                 >
                   <svg
@@ -74,7 +74,7 @@ const Footer = () => {
                     <rect x="3" y="5" width="18" height="14" rx="2" />
                     <path d="M3 7l9 6 9-6" />
                   </svg>
-                  <span>kovapublication@gmail.com</span>
+                  <span>submit@kovapublication.com</span>
                 </a>
               </li>
               <li>
